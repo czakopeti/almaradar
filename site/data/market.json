@@ -5,7 +5,7 @@
   "shops": "2026-12-16",
   "perShop": {
    "iStyle": "2026-12-16",
-   "iBerry": "2026-12-14"
+   "iBerry": "2026-12-16"
   }
  },
  "coef": {
@@ -15,50 +15,50 @@
    "ageMin": 0.26,
    "ageMax": 6.16,
    "beta": {
-    "const": 12.67164,
-    "age": -0.18115,
-    "age2": -0.01548,
-    "v_mini": -0.10113,
-    "v_plus": 0.02838,
-    "v_pro": 0.24722,
-    "v_promax": 0.33511,
-    "v_e": -0.30048,
-    "v_air": -0.07029,
-    "storage": 0.10447,
-    "dealer": 0.13385,
-    "isNew": 0.22256,
-    "battKnown": -0.05367,
-    "batt": 0.07671,
-    "gradeA": 0.05602,
-    "m_iphone-12": -0.03957,
-    "m_iphone-12-mini": -0.10027,
-    "m_iphone-12-pro": -0.01057,
-    "m_iphone-12-pro-max": -0.04464,
-    "m_iphone-13": 0.03241,
-    "m_iphone-13-mini": 0.09858,
-    "m_iphone-13-pro": 0.09994,
-    "m_iphone-13-pro-max": 0.15446,
-    "m_iphone-14": -0.02211,
-    "m_iphone-14-plus": -0.02088,
-    "m_iphone-14-pro": -0.04562,
-    "m_iphone-14-pro-max": -0.04234,
-    "m_iphone-15": -0.02832,
-    "m_iphone-15-plus": 0.01406,
-    "m_iphone-15-pro": -0.03288,
-    "m_iphone-15-pro-max": -0.0263,
-    "m_iphone-16": 0.00847,
-    "m_iphone-16-plus": 0.0073,
-    "m_iphone-16-pro": -0.04827,
-    "m_iphone-16-pro-max": -0.04172,
-    "m_iphone-16e": -0.00023,
-    "m_iphone-17": 0.0468,
-    "m_iphone-17-pro": 0.04152,
-    "m_iphone-17-pro-max": 0.01958,
-    "m_iphone-17e": -0.00477,
-    "m_iphone-18-pro-max": -0.01346,
-    "m_iphone-air": -0.00117
+    "const": 12.67684,
+    "age": -0.18382,
+    "age2": -0.01508,
+    "v_mini": -0.0974,
+    "v_plus": 0.03016,
+    "v_pro": 0.24905,
+    "v_promax": 0.336,
+    "v_e": -0.29179,
+    "v_air": -0.05453,
+    "storage": 0.1008,
+    "dealer": 0.13095,
+    "isNew": 0.22101,
+    "battKnown": -0.05345,
+    "batt": 0.0767,
+    "gradeA": 0.05225,
+    "m_iphone-12": -0.03862,
+    "m_iphone-12-mini": -0.10397,
+    "m_iphone-12-pro": -0.00818,
+    "m_iphone-12-pro-max": -0.04661,
+    "m_iphone-13": 0.02583,
+    "m_iphone-13-mini": 0.10235,
+    "m_iphone-13-pro": 0.10142,
+    "m_iphone-13-pro-max": 0.15481,
+    "m_iphone-14": -0.01884,
+    "m_iphone-14-plus": -0.02327,
+    "m_iphone-14-pro": -0.03527,
+    "m_iphone-14-pro-max": -0.04241,
+    "m_iphone-15": -0.02457,
+    "m_iphone-15-plus": 0.01079,
+    "m_iphone-15-pro": -0.03321,
+    "m_iphone-15-pro-max": -0.0361,
+    "m_iphone-16": 0.00375,
+    "m_iphone-16-plus": 0.01299,
+    "m_iphone-16-pro": -0.05473,
+    "m_iphone-16-pro-max": -0.03135,
+    "m_iphone-16e": -0.00264,
+    "m_iphone-17": 0.04959,
+    "m_iphone-17-pro": 0.03413,
+    "m_iphone-17-pro-max": 0.01918,
+    "m_iphone-17e": -0.00222,
+    "m_iphone-18-pro-max": -0.01191,
+    "m_iphone-air": -0.00091
    },
-   "sigma": 0.1042,
+   "sigma": 0.1019,
    "modelIds": [
     "iphone-12",
     "iphone-12-mini",
@@ -89,65 +89,65 @@
     "iphone-air"
    ],
    "counts": {
-    "iphone-12-pro-max": 14,
     "iphone-12": 72,
-    "iphone-12-mini": 23,
-    "iphone-12-pro": 25,
+    "iphone-12-pro": 27,
+    "iphone-12-mini": 22,
+    "iphone-12-pro-max": 14,
     "iphone-16": 30,
-    "iphone-13-mini": 19,
-    "iphone-15-pro": 66,
-    "iphone-13": 61,
-    "iphone-13-pro": 51,
-    "iphone-13-pro-max": 44,
-    "iphone-14-pro-max": 44,
-    "iphone-14-pro": 51,
-    "iphone-14-plus": 26,
-    "iphone-14": 43,
-    "iphone-15-plus": 15,
-    "iphone-15": 42,
-    "iphone-15-pro-max": 47,
-    "iphone-16-pro-max": 68,
+    "iphone-13-mini": 17,
+    "iphone-15-pro": 64,
+    "iphone-13-pro": 52,
+    "iphone-13": 51,
+    "iphone-13-pro-max": 45,
+    "iphone-14-pro-max": 39,
+    "iphone-14": 38,
+    "iphone-14-pro": 52,
+    "iphone-14-plus": 28,
+    "iphone-15-pro-max": 51,
+    "iphone-15-plus": 16,
+    "iphone-15": 34,
+    "iphone-16-pro-max": 52,
     "iphone-16-pro": 56,
-    "iphone-16e": 6,
-    "iphone-16-plus": 9,
-    "iphone-17-pro-max": 63,
-    "iphone-17e": 9,
-    "iphone-air": 24,
+    "iphone-16-plus": 10,
+    "iphone-16e": 4,
     "iphone-17": 28,
-    "iphone-17-pro": 37,
-    "iphone-18-pro-max": 4
+    "iphone-17-pro-max": 63,
+    "iphone-air": 20,
+    "iphone-17-pro": 34,
+    "iphone-18-pro-max": 4,
+    "iphone-17e": 10
    },
-   "nFit": 899,
-   "nAll": 977
+   "nFit": 854,
+   "nAll": 933
   },
   "ipad": {
    "ageMin": 0.76,
    "ageMax": 8.76,
    "beta": {
-    "const": 12.26261,
-    "age": -0.17757,
-    "age2": -0.00374,
-    "v_air": 0.45127,
-    "v_mini": 0.2604,
-    "storage": 0.12144,
-    "dealer": 0.09223,
-    "isNew": 0.04774,
-    "gradeA": 0.04365,
-    "cellular": 0.03913,
-    "m_ipad-10": 0.01454,
-    "m_ipad-6": 0.03076,
-    "m_ipad-7": -0.02211,
-    "m_ipad-8": -0.04611,
-    "m_ipad-9": 0.00149,
-    "m_ipad-a16": 0.00957,
-    "m_ipad-air-4": 0.01237,
-    "m_ipad-air-m1": -0.02957,
-    "m_ipad-air-m2": 0.04628,
-    "m_ipad-air-m3": 0.03125,
-    "m_ipad-air-m4": -0.05281,
-    "m_ipad-mini-6": 0.00434
+    "const": 12.22423,
+    "age": -0.16494,
+    "age2": -0.00483,
+    "v_air": 0.45302,
+    "v_mini": 0.26224,
+    "storage": 0.12603,
+    "dealer": 0.086,
+    "isNew": 0.07694,
+    "gradeA": 0.04438,
+    "cellular": 0.05449,
+    "m_ipad-10": 0.01685,
+    "m_ipad-6": 0.03222,
+    "m_ipad-7": -0.01932,
+    "m_ipad-8": -0.05597,
+    "m_ipad-9": 0.0093,
+    "m_ipad-a16": 0.00501,
+    "m_ipad-air-4": 0.01053,
+    "m_ipad-air-m1": -0.03279,
+    "m_ipad-air-m2": 0.04778,
+    "m_ipad-air-m3": 0.03749,
+    "m_ipad-air-m4": -0.05546,
+    "m_ipad-mini-6": 0.00437
    },
-   "sigma": 0.1269,
+   "sigma": 0.1276,
    "modelIds": [
     "ipad-10",
     "ipad-6",
@@ -163,54 +163,54 @@
     "ipad-mini-6"
    ],
    "counts": {
-    "ipad-8": 9,
-    "ipad-a16": 24,
-    "ipad-9": 16,
+    "ipad-a16": 25,
+    "ipad-9": 15,
+    "ipad-8": 10,
+    "ipad-air-m4": 21,
     "ipad-7": 2,
     "ipad-6": 4,
     "ipad-10": 3,
     "ipad-mini-6": 1,
-    "ipad-air-m4": 19,
+    "ipad-air-4": 2,
     "ipad-air-m3": 7,
     "ipad-air-m2": 4,
-    "ipad-air-4": 2,
     "ipad-air-m1": 7
    },
-   "nFit": 96,
-   "nAll": 98
+   "nFit": 99,
+   "nAll": 101
   },
   "mac": {
    "ageMin": 0.76,
    "ageMax": 8.46,
    "beta": {
-    "const": 12.92972,
-    "age": -0.15828,
-    "age2": -0.00079,
-    "v_pro": 0.32197,
-    "v_neo": 0.10254,
-    "v_intel": -0.38275,
-    "storage": 0.13374,
-    "dealer": 0.12389,
-    "isNew": 0.03922,
-    "gradeA": -0.02445,
-    "ram": 0.21352,
-    "big": 0.09727,
-    "tierPro": 0.10576,
-    "tierMax": 0.24548,
-    "m_mac-intel": -0.00638,
-    "m_macbook-neo": 0.00171,
-    "m_mba-m1": 0.04591,
-    "m_mba-m2": 0.09219,
-    "m_mba-m3": -0.04469,
-    "m_mba-m4": -0.05837,
-    "m_mba-m5": -0.03572,
-    "m_mbp-m1": -0.08067,
-    "m_mbp-m2": -0.05229,
-    "m_mbp-m3": 0.01835,
-    "m_mbp-m4": 0.04737,
-    "m_mbp-m5": 0.07261
+    "const": 12.9226,
+    "age": -0.1554,
+    "age2": -0.00123,
+    "v_pro": 0.35577,
+    "v_neo": 0.11531,
+    "v_intel": -0.36409,
+    "storage": 0.15335,
+    "dealer": 0.12856,
+    "isNew": 0.02613,
+    "gradeA": 0.00368,
+    "ram": 0.20935,
+    "big": 0.10367,
+    "tierPro": 0.07376,
+    "tierMax": 0.20676,
+    "m_mac-intel": -0.00607,
+    "m_macbook-neo": 0.00192,
+    "m_mba-m1": 0.04037,
+    "m_mba-m2": 0.10554,
+    "m_mba-m3": -0.05157,
+    "m_mba-m4": -0.06003,
+    "m_mba-m5": -0.03609,
+    "m_mbp-m1": -0.07948,
+    "m_mbp-m2": -0.05149,
+    "m_mbp-m3": 0.0106,
+    "m_mbp-m4": 0.04978,
+    "m_mbp-m5": 0.07651
    },
-   "sigma": 0.1059,
+   "sigma": 0.108,
    "modelIds": [
     "mac-intel",
     "macbook-neo",
@@ -226,21 +226,21 @@
     "mbp-m5"
    ],
    "counts": {
-    "mba-m5": 40,
-    "mba-m4": 23,
-    "mba-m3": 17,
-    "mac-intel": 69,
     "mba-m2": 17,
-    "mba-m1": 33,
-    "mbp-m2": 18,
+    "mba-m5": 37,
+    "mac-intel": 70,
+    "mba-m3": 16,
+    "mba-m1": 34,
+    "mba-m4": 25,
+    "mbp-m2": 19,
     "macbook-neo": 1,
-    "mbp-m5": 35,
-    "mbp-m1": 37,
-    "mbp-m3": 26,
-    "mbp-m4": 18
+    "mbp-m5": 31,
+    "mbp-m3": 21,
+    "mbp-m4": 15,
+    "mbp-m1": 36
    },
-   "nFit": 286,
-   "nAll": 334
+   "nFit": 275,
+   "nAll": 322
   }
  },
  "models": {
@@ -257,13 +257,13 @@
   },
   "iphone-se-3": {
    "n": 0,
-   "fair": 66500,
-   "low": 62000,
-   "high": 71300,
+   "fair": 67200,
+   "low": 62700,
+   "high": 71900,
    "seen": false,
-   "fairDealer": 86800,
+   "fairDealer": 87100,
    "byStorage": {
-    "64": 66500
+    "64": 67200
    }
   },
   "iphone-11": {
@@ -293,30 +293,30 @@
   },
   "iphone-12": {
    "n": 72,
-   "fair": 52800,
-   "low": 49300,
-   "high": 56700,
+   "fair": 53100,
+   "low": 49600,
+   "high": 56900,
    "seen": true,
-   "fairDealer": 69000,
+   "fairDealer": 68900,
    "byStorage": {
-    "64": 52800,
+    "64": 53100,
     "128": 58700,
-    "256": 65100
+    "256": 65000
    },
-   "median": 56499.5,
+   "median": 58499.5,
    "min": 20000
   },
   "iphone-12-mini": {
-   "n": 25,
-   "fair": 45800,
-   "low": 42700,
-   "high": 49100,
+   "n": 24,
+   "fair": 46000,
+   "low": 42900,
+   "high": 49200,
    "seen": true,
-   "fairDealer": 59800,
+   "fairDealer": 59600,
    "byStorage": {
-    "64": 45800,
-    "128": 50800,
-    "256": 56400
+    "64": 46000,
+    "128": 50900,
+    "256": 56200
    },
    "median": 50000,
    "min": 25990,
@@ -330,15 +330,16 @@
    "offers": 1
   },
   "iphone-12-pro": {
-   "n": 25,
-   "fair": 69700,
-   "low": 64900,
-   "high": 74700,
+   "n": 27,
+   "fair": 70200,
+   "low": 65600,
+   "high": 75200,
    "seen": true,
-   "fairDealer": 90900,
+   "fairDealer": 91100,
    "byStorage": {
-    "128": 69700,
-    "256": 77300
+    "128": 70200,
+    "256": 77700,
+    "512": 85900
    },
    "median": 75000,
    "min": 48990,
@@ -353,13 +354,13 @@
   },
   "iphone-12-pro-max": {
    "n": 14,
-   "fair": 74900,
-   "low": 69800,
-   "high": 80300,
+   "fair": 75100,
+   "low": 70100,
+   "high": 80400,
    "seen": true,
-   "fairDealer": 97800,
+   "fairDealer": 97400,
    "byStorage": {
-    "128": 74900,
+    "128": 75100,
     "256": 83100
    },
    "median": 83995,
@@ -374,18 +375,18 @@
    "offers": 1
   },
   "iphone-13": {
-   "n": 61,
-   "fair": 78400,
-   "low": 73100,
-   "high": 84100,
+   "n": 51,
+   "fair": 78000,
+   "low": 72900,
+   "high": 83600,
    "seen": true,
-   "fairDealer": 102300,
+   "fairDealer": 101200,
    "byStorage": {
-    "128": 78400,
-    "256": 87000
+    "128": 78000,
+    "256": 86300
    },
-   "median": 89999,
-   "min": 40000,
+   "median": 90000,
+   "min": 49000,
    "bestRefurb": {
     "price": 89900,
     "shop": "iBerry",
@@ -396,17 +397,17 @@
    "offers": 1
   },
   "iphone-13-mini": {
-   "n": 20,
-   "fair": 75700,
-   "low": 70500,
-   "high": 81200,
+   "n": 18,
+   "fair": 76400,
+   "low": 71400,
+   "high": 81900,
    "seen": true,
-   "fairDealer": 98800,
+   "fairDealer": 99100,
    "byStorage": {
-    "128": 75700,
-    "256": 84000
+    "128": 76400,
+    "256": 84500
    },
-   "median": 89990,
+   "median": 89999,
    "min": 35000,
    "bestRefurb": {
     "price": 89900,
@@ -418,16 +419,16 @@
    "offers": 1
   },
   "iphone-13-pro": {
-   "n": 52,
-   "fair": 107400,
-   "low": 100100,
-   "high": 115200,
+   "n": 54,
+   "fair": 108000,
+   "low": 100800,
+   "high": 115700,
    "seen": true,
-   "fairDealer": 140200,
+   "fairDealer": 140000,
    "byStorage": {
-    "128": 107400,
-    "256": 119200,
-    "512": 132300
+    "128": 108000,
+    "256": 119400,
+    "512": 132100
    },
    "median": 129999,
    "min": 45000,
@@ -441,16 +442,16 @@
    "offers": 1
   },
   "iphone-13-pro-max": {
-   "n": 44,
-   "fair": 123800,
-   "low": 115400,
-   "high": 132800,
+   "n": 45,
+   "fair": 124300,
+   "low": 116000,
+   "high": 133100,
    "seen": true,
-   "fairDealer": 161600,
+   "fairDealer": 161100,
    "byStorage": {
-    "128": 123800,
+    "128": 124300,
     "256": 137400,
-    "512": 152600
+    "512": 152000
    },
    "median": 144990,
    "min": 85000,
@@ -464,17 +465,17 @@
    "offers": 1
   },
   "iphone-14": {
-   "n": 45,
-   "fair": 103100,
-   "low": 96100,
-   "high": 110600,
+   "n": 40,
+   "fair": 103600,
+   "low": 96700,
+   "high": 110900,
    "seen": true,
-   "fairDealer": 134600,
+   "fairDealer": 134300,
    "byStorage": {
-    "128": 103100,
-    "256": 114400
+    "128": 103600,
+    "256": 114500
    },
-   "median": 115000,
+   "median": 112000,
    "min": 35000,
    "bestRefurb": {
     "price": 114900,
@@ -486,18 +487,18 @@
    "offers": 1
   },
   "iphone-14-plus": {
-   "n": 26,
-   "fair": 109500,
-   "low": 102100,
-   "high": 117500,
+   "n": 28,
+   "fair": 109600,
+   "low": 102300,
+   "high": 117400,
    "seen": true,
-   "fairDealer": 143000,
+   "fairDealer": 142100,
    "byStorage": {
-    "128": 109500,
-    "256": 121600,
-    "512": 135000
+    "128": 109600,
+    "256": 121200,
+    "512": 134100
    },
-   "median": 130000,
+   "median": 129500,
    "min": 90000,
    "bestRefurb": {
     "price": 129900,
@@ -509,19 +510,19 @@
    "offers": 1
   },
   "iphone-14-pro": {
-   "n": 52,
-   "fair": 128900,
-   "low": 120200,
-   "high": 138300,
+   "n": 53,
+   "fair": 130700,
+   "low": 122000,
+   "high": 140000,
    "seen": true,
-   "fairDealer": 168300,
+   "fairDealer": 169500,
    "byStorage": {
-    "128": 128900,
-    "256": 143100,
-    "1024": 176400
+    "128": 130700,
+    "256": 144500,
+    "1024": 176800
    },
-   "median": 150000,
-   "min": 104990,
+   "median": 152500,
+   "min": 92990,
    "bestRefurb": {
     "price": 149900,
     "shop": "iBerry",
@@ -532,19 +533,18 @@
    "offers": 1
   },
   "iphone-14-pro-max": {
-   "n": 46,
-   "fair": 141200,
-   "low": 131600,
-   "high": 151500,
+   "n": 41,
+   "fair": 141500,
+   "low": 132100,
+   "high": 151600,
    "seen": true,
-   "fairDealer": 184400,
+   "fairDealer": 183500,
    "byStorage": {
-    "128": 141200,
-    "256": 156800,
-    "512": 174000,
-    "1024": 193200
+    "128": 141500,
+    "256": 156500,
+    "512": 173100
    },
-   "median": 162500,
+   "median": 166000,
    "min": 81900,
    "bestRefurb": {
     "price": 159900,
@@ -556,15 +556,15 @@
    "offers": 1
   },
   "iphone-15": {
-   "n": 42,
-   "fair": 137900,
-   "low": 128600,
-   "high": 148000,
+   "n": 34,
+   "fair": 138600,
+   "low": 129400,
+   "high": 148400,
    "seen": true,
-   "fairDealer": 180100,
+   "fairDealer": 179700,
    "byStorage": {
-    "128": 137900,
-    "256": 153100
+    "128": 138600,
+    "256": 153300
    },
    "median": 152995,
    "min": 79990,
@@ -584,31 +584,39 @@
    "offers": 2
   },
   "iphone-15-plus": {
-   "n": 15,
-   "fair": 148100,
-   "low": 138000,
-   "high": 158800,
+   "n": 16,
+   "fair": 148000,
+   "low": 138200,
+   "high": 158500,
    "seen": true,
-   "fairDealer": 193300,
+   "fairDealer": 191900,
    "byStorage": {
-    "128": 148100,
-    "256": 164400
+    "128": 148000,
+    "256": 163700
    },
-   "median": 175000,
-   "min": 90000
+   "median": 167500,
+   "min": 90000,
+   "bestRefurb": {
+    "price": 164900,
+    "shop": "iBerry",
+    "storage": 128,
+    "url": "https://iberry.hu/hasznalt-iphone/iphone-15-plus/",
+    "from": true
+   },
+   "offers": 1
   },
   "iphone-15-pro": {
-   "n": 66,
-   "fair": 175800,
-   "low": 163900,
-   "high": 188600,
+   "n": 64,
+   "fair": 176300,
+   "low": 164600,
+   "high": 188800,
    "seen": true,
-   "fairDealer": 229500,
+   "fairDealer": 228600,
    "byStorage": {
-    "128": 175800,
-    "256": 195200,
-    "512": 216700,
-    "1024": 240500
+    "128": 176300,
+    "256": 195000,
+    "512": 215600,
+    "1024": 238500
    },
    "median": 200000,
    "min": 125000,
@@ -622,18 +630,18 @@
    "offers": 1
   },
   "iphone-15-pro-max": {
-   "n": 48,
-   "fair": 193200,
-   "low": 180100,
-   "high": 207300,
+   "n": 51,
+   "fair": 191700,
+   "low": 179000,
+   "high": 205300,
    "seen": true,
-   "fairDealer": 252300,
+   "fairDealer": 248600,
    "byStorage": {
-    "256": 193200,
-    "512": 214500
+    "256": 191700,
+    "512": 212000
    },
-   "median": 219990,
-   "min": 169900,
+   "median": 215000,
+   "min": 165000,
    "bestRefurb": {
     "price": 214900,
     "shop": "iBerry",
@@ -645,16 +653,16 @@
   },
   "iphone-16": {
    "n": 31,
-   "fair": 186800,
-   "low": 174200,
-   "high": 200400,
+   "fair": 186200,
+   "low": 173900,
+   "high": 199500,
    "seen": true,
-   "fairDealer": 243900,
+   "fairDealer": 241500,
    "byStorage": {
-    "128": 186800,
-    "256": 207400
+    "128": 186200,
+    "256": 206000
    },
-   "median": 232450,
+   "median": 224995,
    "min": 60000,
    "bestRefurb": {
     "price": 204900,
@@ -666,17 +674,17 @@
    "offers": 1
   },
   "iphone-16-plus": {
-   "n": 9,
-   "fair": 192000,
-   "low": 179000,
-   "high": 206000,
+   "n": 10,
+   "fair": 193700,
+   "low": 180800,
+   "high": 207500,
    "seen": true,
-   "fairDealer": 250600,
+   "fairDealer": 251200,
    "byStorage": {
-    "128": 192000,
-    "256": 213100
+    "128": 193700,
+    "256": 214200
    },
-   "median": 219000,
+   "median": 219500,
    "min": 199900,
    "bestRefurb": {
     "price": 229900,
@@ -689,17 +697,17 @@
   },
   "iphone-16-pro": {
    "n": 56,
-   "fair": 226000,
-   "low": 210700,
-   "high": 242500,
+   "fair": 225300,
+   "low": 210400,
+   "high": 241300,
    "seen": true,
-   "fairDealer": 295100,
+   "fairDealer": 292200,
    "byStorage": {
-    "128": 226000,
-    "256": 250900
+    "128": 225300,
+    "256": 249200
    },
    "median": 259945,
-   "min": 209990,
+   "min": 215000,
    "bestRefurb": {
     "price": 249900,
     "shop": "iBerry",
@@ -710,18 +718,18 @@
    "offers": 1
   },
   "iphone-16-pro-max": {
-   "n": 68,
-   "fair": 248400,
-   "low": 231600,
-   "high": 266500,
+   "n": 52,
+   "fair": 251600,
+   "low": 234900,
+   "high": 269500,
    "seen": true,
-   "fairDealer": 324300,
+   "fairDealer": 326300,
    "byStorage": {
-    "256": 248400,
-    "512": 275800,
-    "1024": 306200
+    "256": 251600,
+    "512": 278300,
+    "1024": 307800
    },
-   "median": 279945,
+   "median": 282445,
    "min": 15000,
    "bestRefurb": {
     "price": 274900,
@@ -733,31 +741,31 @@
    "offers": 1
   },
   "iphone-16e": {
-   "n": 6,
-   "fair": 153100,
-   "low": 142700,
-   "high": 164200,
+   "n": 4,
+   "fair": 154300,
+   "low": 144100,
+   "high": 165300,
    "seen": true,
-   "fairDealer": 199800,
+   "fairDealer": 200100,
    "byStorage": {
-    "128": 153100
+    "128": 154300
    },
-   "median": 169995,
+   "median": 169994.5,
    "min": 150000
   },
   "iphone-17": {
    "n": 28,
-   "fair": 245700,
-   "low": 229100,
-   "high": 263600,
+   "fair": 247100,
+   "low": 230700,
+   "high": 264600,
    "seen": true,
-   "fairDealer": 320800,
+   "fairDealer": 320400,
    "byStorage": {
-    "256": 245700,
-    "512": 272800
+    "256": 247100,
+    "512": 273300
    },
-   "median": 329990,
-   "min": 249990,
+   "median": 326995,
+   "min": 259990,
    "bestNew": {
     "price": 419990,
     "shop": "Apple",
@@ -775,17 +783,17 @@
    "offers": 3
   },
   "iphone-17-pro": {
-   "n": 38,
-   "fair": 313000,
-   "low": 291800,
-   "high": 335700,
+   "n": 35,
+   "fair": 312100,
+   "low": 291400,
+   "high": 334300,
    "seen": true,
-   "fairDealer": 408600,
+   "fairDealer": 404700,
    "byStorage": {
-    "256": 313000,
-    "512": 347400
+    "256": 312100,
+    "512": 345200
    },
-   "median": 369990,
+   "median": 369995,
    "min": 55000,
    "bestRefurb": {
     "price": 319900,
@@ -798,19 +806,19 @@
   },
   "iphone-17-pro-max": {
    "n": 63,
-   "fair": 334300,
-   "low": 311600,
-   "high": 358600,
+   "fair": 335400,
+   "low": 313100,
+   "high": 359200,
    "seen": true,
-   "fairDealer": 436400,
+   "fairDealer": 434900,
    "byStorage": {
-    "256": 334300,
-    "512": 371100,
-    "1024": 412000,
-    "2048": 457400
+    "256": 335400,
+    "512": 370900,
+    "1024": 410300,
+    "2048": 453800
    },
    "median": 399990,
-   "min": 315000,
+   "min": 310000,
    "bestRefurb": {
     "price": 354900,
     "shop": "iBerry",
@@ -821,18 +829,18 @@
    "offers": 1
   },
   "iphone-air": {
-   "n": 25,
-   "fair": 218300,
-   "low": 203500,
-   "high": 234200,
+   "n": 21,
+   "fair": 222400,
+   "low": 207700,
+   "high": 238300,
    "seen": true,
-   "fairDealer": 285000,
+   "fairDealer": 288500,
    "byStorage": {
-    "256": 218300,
-    "1024": 269000
+    "256": 222400,
+    "1024": 272100
    },
-   "median": 254995,
-   "min": 205000,
+   "median": 274450,
+   "min": 209999,
    "bestNew": {
     "price": 499990,
     "shop": "Apple",
@@ -850,16 +858,16 @@
    "offers": 4
   },
   "iphone-17e": {
-   "n": 9,
-   "fair": 192200,
-   "low": 179100,
-   "high": 206100,
+   "n": 10,
+   "fair": 195000,
+   "low": 182100,
+   "high": 208900,
    "seen": true,
-   "fairDealer": 250900,
+   "fairDealer": 252900,
    "byStorage": {
-    "256": 192200
+    "256": 195000
    },
-   "median": 259900,
+   "median": 259949.5,
    "min": 130000,
    "bestNew": {
     "price": 319990,
@@ -872,13 +880,13 @@
   },
   "iphone-18-pro": {
    "n": 0,
-   "fair": 368400,
-   "low": 343500,
-   "high": 395300,
+   "fair": 370900,
+   "low": 346300,
+   "high": 397200,
    "seen": false,
    "fairDealer": 481000,
    "byStorage": {
-    "256": 368400
+    "256": 370900
    },
    "bestNew": {
     "price": 21990,
@@ -891,14 +899,14 @@
   },
   "iphone-18-pro-max": {
    "n": 4,
-   "fair": 396900,
-   "low": 370000,
-   "high": 425800,
+   "fair": 399800,
+   "low": 373200,
+   "high": 428200,
    "seen": true,
-   "fairDealer": 518200,
+   "fairDealer": 518400,
    "byStorage": {
-    "256": 396900,
-    "512": 440600
+    "256": 399800,
+    "512": 442200
    },
    "median": 649990,
    "min": 649990,
@@ -938,14 +946,14 @@
   },
   "ipad-6": {
    "n": 4,
-   "fair": 34600,
-   "low": 31700,
-   "high": 37700,
+   "fair": 34200,
+   "low": 31400,
+   "high": 37300,
    "seen": true,
-   "fairDealer": 39600,
+   "fairDealer": 39000,
    "byStorage": {
-    "32": 34600,
-    "128": 44100
+    "32": 34200,
+    "128": 44000
    },
    "median": 40000,
    "min": 37000
@@ -953,10 +961,10 @@
   "ipad-7": {
    "n": 3,
    "fair": 46800,
-   "low": 43000,
+   "low": 42900,
    "high": 51000,
    "seen": true,
-   "fairDealer": 53600,
+   "fairDealer": 53300,
    "byStorage": {
     "32": 46800
    },
@@ -965,57 +973,57 @@
   },
   "ipad-8": {
    "n": 12,
-   "fair": 57400,
-   "low": 52700,
-   "high": 62600,
+   "fair": 56800,
+   "low": 52100,
+   "high": 61800,
    "seen": true,
-   "fairDealer": 65800,
+   "fairDealer": 64700,
    "byStorage": {
-    "32": 57400,
-    "128": 73200
+    "32": 56800,
+    "128": 73000
    },
-   "median": 65000,
+   "median": 60950,
    "min": 50000
   },
   "ipad-9": {
-   "n": 19,
-   "fair": 75100,
-   "low": 68900,
-   "high": 81800,
+   "n": 18,
+   "fair": 75500,
+   "low": 69300,
+   "high": 82300,
    "seen": true,
-   "fairDealer": 86000,
+   "fairDealer": 86100,
    "byStorage": {
-    "64": 75100,
-    "256": 95700
+    "64": 75500,
+    "256": 97200
    },
    "median": 80000,
    "min": 50000
   },
   "ipad-10": {
    "n": 3,
-   "fair": 96200,
-   "low": 88300,
-   "high": 104700,
+   "fair": 95900,
+   "low": 88000,
+   "high": 104500,
    "seen": true,
-   "fairDealer": 110200,
+   "fairDealer": 109300,
    "byStorage": {
-    "64": 96200
+    "64": 95900
    },
    "median": 90000,
    "min": 80000
   },
   "ipad-a16": {
-   "n": 24,
-   "fair": 154500,
-   "low": 141900,
-   "high": 168300,
+   "n": 26,
+   "fair": 150800,
+   "low": 138400,
+   "high": 164400,
    "seen": true,
-   "fairDealer": 177000,
+   "fairDealer": 171800,
    "byStorage": {
-    "128": 154500,
-    "256": 174500
+    "128": 150800,
+    "256": 171100
    },
-   "median": 166500,
+   "median": 162500,
    "min": 130000,
    "bestNew": {
     "price": 21990,
@@ -1028,74 +1036,74 @@
   },
   "ipad-air-4": {
    "n": 3,
-   "fair": 97800,
-   "low": 89800,
-   "high": 106500,
+   "fair": 97600,
+   "low": 89500,
+   "high": 106300,
    "seen": true,
-   "fairDealer": 112000,
+   "fairDealer": 111200,
    "byStorage": {
-    "64": 97800,
-    "256": 124700
+    "64": 97600,
+    "256": 125600
    },
    "median": 115000,
    "min": 109999
   },
   "ipad-air-m1": {
    "n": 8,
-   "fair": 127300,
-   "low": 116900,
-   "high": 138700,
+   "fair": 126700,
+   "low": 116300,
+   "high": 138100,
    "seen": true,
-   "fairDealer": 145800,
+   "fairDealer": 144400,
    "byStorage": {
-    "64": 127300,
-    "256": 162300
+    "64": 126700,
+    "256": 163100
    },
    "median": 134995,
    "min": 110000
   },
   "ipad-air-m2": {
    "n": 4,
-   "fair": 215600,
-   "low": 197900,
-   "high": 234800,
+   "fair": 213400,
+   "low": 195900,
+   "high": 232600,
    "seen": true,
-   "fairDealer": 247000,
+   "fairDealer": 243200,
    "byStorage": {
-    "128": 215600,
-    "256": 243400
+    "128": 213400,
+    "256": 242100
    },
    "median": 269950,
    "min": 220000
   },
   "ipad-air-m3": {
    "n": 8,
-   "fair": 248000,
-   "low": 227600,
-   "high": 270100,
+   "fair": 245100,
+   "low": 224900,
+   "high": 267100,
    "seen": true,
-   "fairDealer": 284000,
+   "fairDealer": 279300,
    "byStorage": {
-    "128": 248000,
-    "256": 280000
+    "128": 245100,
+    "256": 278000
    },
    "median": 294995,
    "min": 240000
   },
   "ipad-air-m4": {
-   "n": 19,
-   "fair": 274800,
-   "low": 252300,
-   "high": 299400,
+   "n": 21,
+   "fair": 266600,
+   "low": 244700,
+   "high": 290600,
    "seen": true,
-   "fairDealer": 314800,
+   "fairDealer": 303800,
    "byStorage": {
-    "128": 274800,
-    "256": 310300,
-    "1024": 395600
+    "128": 266600,
+    "256": 302500,
+    "1024": 389200
    },
-   "median": 299990,
-   "min": 235000,
+   "median": 299900,
+   "min": 225500,
    "bestNew": {
     "price": 349990,
     "shop": "Apple",
@@ -1108,10 +1116,10 @@
   "ipad-mini-6": {
    "n": 1,
    "fair": 97700,
-   "low": 89700,
-   "high": 106400,
+   "low": 89600,
+   "high": 106500,
    "seen": true,
-   "fairDealer": 111900,
+   "fairDealer": 111300,
    "byStorage": {
     "64": 97700
    },
@@ -1120,13 +1128,13 @@
   },
   "ipad-mini-a17": {
    "n": 0,
-   "fair": 183900,
-   "low": 168800,
-   "high": 200300,
+   "fair": 181300,
+   "low": 166300,
+   "high": 197500,
    "seen": false,
-   "fairDealer": 210600,
+   "fairDealer": 206500,
    "byStorage": {
-    "128": 183900
+    "128": 181300
    }
   },
   "ipad-mini-oled": {
@@ -1161,15 +1169,15 @@
    "offers": 1
   },
   "mba-m1": {
-   "n": 33,
-   "fair": 160700,
-   "low": 149700,
-   "high": 172600,
+   "n": 34,
+   "fair": 158900,
+   "low": 147800,
+   "high": 170900,
    "seen": true,
-   "fairDealer": 177500,
+   "fairDealer": 181400,
    "byStorage": {
-    "256": 160700,
-    "512": 183700
+    "256": 158900,
+    "512": 185200
    },
    "median": 165000,
    "min": 12000,
@@ -1184,60 +1192,58 @@
   },
   "mba-m2": {
    "n": 17,
-   "fair": 223400,
-   "low": 208000,
-   "high": 239900,
+   "fair": 225800,
+   "low": 209900,
+   "high": 242800,
    "seen": true,
-   "fairDealer": 246800,
+   "fairDealer": 257700,
    "byStorage": {
-    "256": 223400,
-    "512": 255400,
-    "1024": 291900
+    "256": 225800,
+    "512": 263200
    },
-   "median": 269990,
+   "median": 260000,
    "min": 189999
   },
   "mba-m3": {
-   "n": 17,
-   "fair": 253300,
-   "low": 235800,
-   "high": 272000,
+   "n": 16,
+   "fair": 250900,
+   "low": 233300,
+   "high": 269800,
    "seen": true,
-   "fairDealer": 279700,
+   "fairDealer": 286400,
    "byStorage": {
-    "256": 253300,
-    "512": 289500
+    "256": 250900,
+    "512": 292500
    },
-   "median": 319000,
+   "median": 309500,
    "min": 229000
   },
   "mba-m4": {
-   "n": 23,
-   "fair": 363600,
-   "low": 338600,
-   "high": 390500,
+   "n": 25,
+   "fair": 360300,
+   "low": 335000,
+   "high": 387500,
    "seen": true,
-   "fairDealer": 401600,
+   "fairDealer": 411200,
    "byStorage": {
-    "256": 363600,
-    "512": 415600
+    "256": 360300,
+    "512": 420000
    },
-   "median": 380000,
-   "min": 329999
+   "median": 375000,
+   "min": 324000
   },
   "mba-m5": {
-   "n": 40,
-   "fair": 436600,
-   "low": 406500,
-   "high": 468900,
+   "n": 37,
+   "fair": 432400,
+   "low": 402000,
+   "high": 465000,
    "seen": true,
-   "fairDealer": 482200,
+   "fairDealer": 493500,
    "byStorage": {
-    "256": 381900,
-    "512": 436600,
-    "1024": 499100
+    "512": 432400,
+    "1024": 504000
    },
-   "median": 487990,
+   "median": 479990,
    "min": 399900,
    "bestNew": {
     "price": 499990,
@@ -1250,13 +1256,13 @@
   },
   "macbook-neo": {
    "n": 1,
-   "fair": 405600,
-   "low": 377700,
-   "high": 435700,
+   "fair": 408800,
+   "low": 380100,
+   "high": 439700,
    "seen": true,
-   "fairDealer": 448100,
+   "fairDealer": 466600,
    "byStorage": {
-    "256": 405600
+    "256": 408800
    },
    "median": 479990,
    "min": 479990,
@@ -1270,66 +1276,65 @@
    "offers": 1
   },
   "mbp-m1": {
-   "n": 37,
-   "fair": 281200,
-   "low": 261800,
-   "high": 302000,
+   "n": 36,
+   "fair": 288800,
+   "low": 268600,
+   "high": 310600,
    "seen": true,
-   "fairDealer": 310600,
+   "fairDealer": 329700,
    "byStorage": {
-    "256": 246000,
-    "512": 281200,
-    "1024": 321400,
-    "2048": 367400
+    "256": 247800,
+    "512": 288800,
+    "1024": 336700,
+    "2048": 392500
    },
-   "median": 369000,
+   "median": 374500,
    "min": 99999
   },
   "mbp-m2": {
-   "n": 18,
-   "fair": 358700,
-   "low": 334000,
-   "high": 385200,
+   "n": 19,
+   "fair": 368800,
+   "low": 342900,
+   "high": 396700,
    "seen": true,
-   "fairDealer": 396200,
+   "fairDealer": 421000,
    "byStorage": {
-    "256": 313800,
-    "500": 357000,
-    "512": 358700,
-    "1024": 410000
+    "256": 316400,
+    "512": 368800,
+    "1024": 429900,
+    "524288": 1709200
    },
-   "median": 509994.5,
-   "min": 239000
+   "median": 529990,
+   "min": 220000
   },
   "mbp-m3": {
-   "n": 26,
-   "fair": 351600,
-   "low": 327300,
-   "high": 377600,
+   "n": 21,
+   "fair": 360000,
+   "low": 334700,
+   "high": 387200,
    "seen": true,
-   "fairDealer": 388300,
+   "fairDealer": 410900,
    "byStorage": {
-    "512": 351600,
-    "1024": 401900,
-    "2048": 459400
+    "512": 360000,
+    "1024": 419600,
+    "2048": 489200
    },
-   "median": 649995,
-   "min": 395000
+   "median": 649990,
+   "min": 375000
   },
   "mbp-m4": {
-   "n": 18,
-   "fair": 527100,
-   "low": 490800,
-   "high": 566100,
+   "n": 15,
+   "fair": 542600,
+   "low": 504500,
+   "high": 583600,
    "seen": true,
-   "fairDealer": 582200,
+   "fairDealer": 619300,
    "byStorage": {
-    "500": 524700,
-    "512": 527100,
-    "1024": 602500
+    "512": 542600,
+    "1024": 632500
    },
-   "median": 719990,
-   "min": 180000,
+   "median": 739990,
+   "min": 449990,
    "bestNew": {
     "price": 1599990,
     "shop": "iStyle",
@@ -1339,19 +1344,19 @@
    "offers": 1
   },
   "mbp-m5": {
-   "n": 35,
-   "fair": 629800,
-   "low": 586400,
-   "high": 676400,
+   "n": 31,
+   "fair": 648400,
+   "low": 602900,
+   "high": 697400,
    "seen": true,
-   "fairDealer": 695600,
+   "fairDealer": 740100,
    "byStorage": {
-    "512": 629800,
-    "1024": 719900,
-    "2048": 822900,
-    "4096": 940700
+    "512": 648400,
+    "1024": 755900,
+    "2048": 881200,
+    "4096": 1027200
    },
-   "median": 1300000,
+   "median": 1299990,
    "min": 600000,
    "bestNew": {
     "price": 799990,
@@ -1362,21 +1367,21 @@
    "offers": 37
   },
   "mac-intel": {
-   "n": 70,
-   "fair": 69200,
-   "low": 64400,
-   "high": 74300,
+   "n": 71,
+   "fair": 69500,
+   "low": 64700,
+   "high": 74800,
    "seen": true,
-   "fairDealer": 76500,
+   "fairDealer": 79400,
    "byStorage": {
-    "256": 69200,
-    "500": 78800,
-    "512": 79100,
-    "1024": 90400,
-    "4096": 118200
+    "256": 69500,
+    "500": 80600,
+    "512": 81100,
+    "1024": 94500,
+    "4096": 128400
    },
-   "median": 75000,
-   "min": 34000
+   "median": 79990,
+   "min": 30000
   },
   "watch-s12": {
    "n": 0,
@@ -1441,54 +1446,54 @@
  },
  "insights": {
   "iphone": {
-   "dealer": 14.3,
-   "isNew": 24.9,
+   "dealer": 14,
+   "isNew": 24.7,
    "batt10": 8,
-   "storageDouble": 11,
-   "gradeA": 5.8,
-   "perYear": -21.6,
-   "n": 977,
-   "nFit": 899,
-   "sigma": 0.1042
+   "storageDouble": 10.6,
+   "gradeA": 5.4,
+   "perYear": -21.7,
+   "n": 933,
+   "nFit": 854,
+   "sigma": 0.1019
   },
   "ipad": {
-   "dealer": 9.7,
-   "isNew": 4.9,
+   "dealer": 9,
+   "isNew": 8,
    "batt10": 0,
-   "storageDouble": 12.9,
+   "storageDouble": 13.4,
    "gradeA": 4.5,
-   "perYear": -17.5,
-   "n": 98,
-   "nFit": 96,
-   "sigma": 0.1269
+   "perYear": -16.8,
+   "n": 101,
+   "nFit": 99,
+   "sigma": 0.1276
   },
   "mac": {
-   "dealer": 13.2,
-   "isNew": 4,
+   "dealer": 13.7,
+   "isNew": 2.6,
    "batt10": 0,
-   "storageDouble": 14.3,
-   "gradeA": -2.4,
-   "perYear": -14.9,
-   "n": 334,
-   "nFit": 286,
-   "sigma": 0.1059
+   "storageDouble": 16.6,
+   "gradeA": 0.4,
+   "perYear": -14.8,
+   "n": 322,
+   "nFit": 275,
+   "sigma": 0.108
   }
  },
  "counts": {
-  "raw": 1662,
-  "usable": 1433,
+  "raw": 1607,
+  "usable": 1380,
   "skipped": {
-   "noModel": 154,
-   "accessory": 4,
-   "multi": 40,
-   "price": 3,
-   "dup": 28,
+   "noModel": 159,
+   "accessory": 5,
+   "multi": 35,
+   "price": 4,
+   "dup": 24,
    "defect": 0
   },
   "byFamily": {
-   "iphone": 990,
-   "ipad": 108,
-   "mac": 335
+   "iphone": 946,
+   "ipad": 111,
+   "mac": 323
   }
  },
  "shops": [
